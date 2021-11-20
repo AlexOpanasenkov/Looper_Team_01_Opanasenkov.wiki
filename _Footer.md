@@ -8,3 +8,5 @@ https://docs.google.com/document/d/13-244lCcgIQPrn62xd42ycLL3OlsjrGOaa28R6MSvlw/
 Отправить обратно в результате работы
 Скриншот.
 Код проекта (в zip-архиве).
+Присылайте результаты на электронный адрес hr@activewizards.com с темой: HTML-разработчик - Результаты тестового задания на вакансию - 2021.
+Send results to the email address hr@activewizards.com with the subject: HTML developer - Test assignment results for a vacancy - 2021.
